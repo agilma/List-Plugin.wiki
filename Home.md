@@ -6,3 +6,6 @@ Input Mask Numeric or Price
 
 VCalendar like Date Picker
 * https://github.com/nathanreyes/v-calendar or https://vcalendar.io/
+
+PrintJS
+* https://github.com/crabbly/print.js or https://printjs.crabbly.com/
