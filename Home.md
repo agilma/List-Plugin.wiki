@@ -3,3 +3,6 @@ Export to CSV/XLS
 
 Input Mask Numeric or Price
 * https://github.com/kevinongko/vue-numeric
+
+VCalendar like Date Picker
+* https://github.com/nathanreyes/v-calendar or https://vcalendar.io/
