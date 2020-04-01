@@ -9,3 +9,6 @@ VCalendar like Date Picker
 
 PrintJS
 * https://github.com/crabbly/print.js or https://printjs.crabbly.com/
+
+Plugin Nuxt for Detect Device
+* https://github.com/nuxt-community/device-module
