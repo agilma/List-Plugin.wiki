@@ -12,3 +12,6 @@ PrintJS
 
 Plugin Nuxt for Detect Device
 * https://github.com/nuxt-community/device-module
+
+Plugin browser acl
+* https://github.com/mblarsen/vue-browser-acl
